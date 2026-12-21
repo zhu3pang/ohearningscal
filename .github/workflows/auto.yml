@@ -30,6 +30,8 @@ jobs:
       env:
         SHOULD_GEN_SELECTED: ${{ vars.SHOULD_GEN_SELECTED }}
         SHOULD_GEN_ALL: ${{ vars.SHOULD_GEN_ALL }}
+        NASDAQ_API_BASE: ${{ vars.NASDAQ_API_BASE }}
+        NASDAQ_PROXY_URL: ${{ secrets.NASDAQ_PROXY_URL }}
 
     - name: Waiting for 10 seconds
       run: sleep 10
